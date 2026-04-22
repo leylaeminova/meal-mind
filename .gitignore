@@ -1,0 +1,19 @@
+node_modules/
+
+# Env files
+.env
+.env.local
+.env.*.local
+
+# Supabase local temp
+api/supabase/.temp/
+
+# Expo
+mobile/.expo/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
